@@ -1,0 +1,1 @@
+(C) Copyright 2023 by RSJ Software GmbH Germering. All rights reserved.
